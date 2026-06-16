@@ -1,0 +1,91 @@
+Arbitrary Precision Integer Calculator
+1. Introduction
+
+An Arbitrary Precision Calculator is a calculator that can perform arithmetic operations on integers of any length, beyond the size limits of standard C data types such as int, long, or long long.
+
+This project implements an arbitrary precision calculator using linked lists to store and process large integers. The calculator performs one arithmetic operation at a time on integer operands.
+
+2. Objective
+
+    -The objective of this project is:
+
+    -To understand limitations of built-in data types
+
+    -To implement large integer arithmetic using dynamic data structures
+
+    -To perform basic arithmetic operations on arbitrarily large integers
+
+3. Features
+
+    -Supports integers of unlimited length
+
+    -Performs one operation at a time
+
+    -Handles the following operations:
+
+    -Addition
+
+    -Subtraction
+
+    -Multiplication
+
+    -Division 
+
+    -Operates only on integer values
+
+    -Uses dynamic memory allocation
+
+4. Data Structure Used
+
+    -Doubly Linked List
+
+        -Each digit of a number is stored in a node of a doubly linked list.
+
+        -Node Structure
+
+            digit : Stores a single digit (0–9)
+
+            prev : Pointer to previous digit
+
+            next : Pointer to next digit
+
+
+    5. Working Principle
+
+        User inputs two large integers and an operator.
+
+        Each integer is converted into a linked list representation.
+
+        The selected operation is performed digit-by-digit using linked list traversal.
+
+        Carry and borrow are handled manually.
+
+        The result is stored in a new linked list.
+
+        The result is displayed as an integer.
+
+        Only one operation is executed per run.
+
+6. Operations Implemented
+
+Addition
+
+    Digits are added from least significant digit
+
+    Carry is propagated forward
+
+    Subtraction
+
+    Borrow is handled using previous nodes
+
+    Operands are compared to determine validity
+
+    Multiplication
+
+    Implemented using repeated addition or digit-wise multiplication
+
+    Division
+
+    Implemented using repeated subtraction
+
+    Quotient is incremented until the dividend becomes smaller than the divisor
